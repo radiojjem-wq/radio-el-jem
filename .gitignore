@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# TypeScript / caches
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Local runtime data & temporary files
+data/db.json
+*.tmp
+.DS_Store
+.env*.local
+
+# Workspace artifacts
+uploads/
+.arena/
+*.zip
